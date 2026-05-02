@@ -82,7 +82,7 @@ export default function Home() {
       <header className={styles.header}>
         <div className={styles.logo}>
           <FiZap className={styles.logoIcon} />
-          <span>Antigravity<span className="gradient-text">ATS</span></span>
+          <span>The Resume <span className="gradient-text">ATS</span></span>
         </div>
       </header>
 
